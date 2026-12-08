@@ -1,0 +1,24 @@
+# OrCAD / Cadence design & library files
+*.dsn
+*.opj
+*.olb
+*.dbk
+*.dml
+
+# BOM & spreadsheet data
+*.bom
+*.xlsx
+*.xls
+*.csv
+*.tsv
+
+# Secrets & environment
+.env
+*.pem
+
+# Python / build / temporary artifacts
+__pycache__/
+dist/
+build/
+scratch/
+*.log
